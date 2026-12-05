@@ -1,0 +1,1132 @@
+摊位列表参考来源：https://hamp.ai/event/kyouto2026?subEvent=文々。新聞友の会
+{{摊位列表|
+|活动届数 = 17
+|摊位 = 
+{{摊位信息|
+|摊位编号 = 文-01,02
+|社团页面 = 京都文々。新聞社
+|官网 = https://bunbunmaru-np.com/2026kikaku.htm 官网，https://www.pixiv.net/users/274931 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-03,04
+|社团页面 = 京都文々。新聞社　鹿児島支局
+|官网 = https://bunbunmaru-np.com/2026kikaku.htm#news 官网，https://www.pixiv.net/users/274931 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-05,06
+|社团页面 = 京都文々。新聞社　大阪支局
+|官网 = https://bunbunmaru-np.com/2026kikaku.htm 官网，https://www.pixiv.net/users/274931 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-08
+|社团页面 = SAKURAis
+|官网 = https://sakura1017.wixsite.com/home 官网，https://www.pixiv.net/users/27231515 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-09
+|社团页面 = あくせるぐらいど
+|官网 = https://www.pixiv.net/users/25139938 Pixiv，https://twitter.com/L86koubou X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-10
+|社团页面 = 放浪天狗
+|官网 = https://twitter.com/ayareemu4649 X，https://youtube.com/@aya_reimu_ho?si=oGp8936fRk11hTvu YouTube
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-11
+|社团页面 = 拳集会
+|官网 = https://twitter.com/2sya_kfx X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-12
+|社团页面 = 奔走少年
+|官网 = https://twitter.com/shunshunYNS X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-13
+|社团页面 = ハルキゲニア
+|官网 = https://twitter.com/cellisco X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-14
+|社团页面 = 鴉天狗鉄道
+|官网 = https://www.pixiv.net/users/528520 Pixiv，https://twitter.com/kbyashu X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-15,16
+|社团页面 = 満福神社
+|官网 = https://twitter.com/manpuku_jinja X，https://www.youtube.com/user/manpukujinja YouTube
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-17,18
+|社团页面 = ハクレイフロンティア+SITAPPA GAMES
+|官网 = https://sitappa.com/hakurei_ss/ 官网，https://twitter.com/Sitacom X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-19,20
+|社团页面 = フクツノドクソーリョク
+|官网 = https://twitter.com/YT42866878 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-21,22
+|社团页面 = テレピン1000ml
+|官网 = https://www.pixiv.net/users/444924 Pixiv，https://twitter.com/kabadikara X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-23
+|社团页面 = 霜月庭園
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-25,26
+|社团页面 = 狐の工作室
+|官网 = https://twitter.com/mizuhasi_yukkie X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 文-27,28
+|社团页面 = 狐の衣装室
+|官网 = https://twitter.com/mizuhasi_yukkie X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-01,02
+|社团页面 = 玲瓏のHydrangea
+|官网 = https://lit.link/reirounohydrangea 官网，https://www.pixiv.net/users/103459414 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-03,04
+|社团页面 = 彩音 ～xi-on～
+|官网 = https://twitter.com/xion_p X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-05,06
+|社团页面 = 舞々
+|官网 = http://nishijimamai327.wixsite.com/-site 官网，https://www.pixiv.net/users/5284 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-07,08
+|社团页面 = K2E Cradle
+|官网 = https://lit.link/NEMESYSmikoto 官网，https://twitter.com/project_nemesys X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-09
+|社团页面 = CC姫工
+|官网 = https://twitter.com/NNN971 X，https://www.youtube.com/@namaha-cc7719 YouTube
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-10
+|社团页面 = Walrus Yawn
+|官网 = https://twitter.com/shira_susu X，https://www.youtube.com/@FloatingTorch YouTube
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-11,12
+|社团页面 = Re:Volte
+|官网 = https://www.pixiv.net/users/457398 Pixiv，https://twitter.com/ravy_revolte X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-13,14
+|社团页面 = TAMUSIC
+|官网 = https://twitter.com/TAMUSIC X，https://www.youtube.com/user/violinpiano2 YouTube
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-15
+|社团页面 = Telluric Sonata
+|官网 = https://twitter.com/telluricSonata X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-17
+|社团页面 = こまめすがた
+|官网 = https://www.pixiv.net/users/3905389 Pixiv，https://twitter.com/eclair5000 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-18
+|社团页面 = しもやけ堂
+|官网 = https://www.pixiv.net/users/23239 Pixiv，https://twitter.com/touma00 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-19
+|社团页面 = 難民ふぇすてぃばる
+|官网 = https://www.pixiv.net/users/745461 Pixiv，https://twitter.com/gibuchoko X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-20
+|社团页面 = せとらん110支部
+|官网 = https://www.pixiv.net/users/18638674 Pixiv，https://twitter.com/itouseto110 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-21
+|社团页面 = Reverse Noise
+|官网 = http://karen.saiin.net/~yamu/ 官网，https://www.pixiv.net/users/23621 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-22
+|社团页面 = エンミ(東方絵師)
+|官网 = https://www.pixiv.net/users/67308003 Pixiv，https://twitter.com/EnmiMontoria X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-23
+|社团页面 = まっこてやっせん堂
+|官网 = https://www.pixiv.net/users/4896682 Pixiv，https://twitter.com/GejiShameimaru X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-24
+|社团页面 = 我楽々のサークル
+|官网 = https://www.pixiv.net/users/6545445 Pixiv，https://twitter.com/Garara_Diary X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-25,26
+|社团页面 = あざらしワルツ
+|官网 = https://www.pixiv.net/users/219260 Pixiv，https://twitter.com/yukihimeharuka X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-27
+|社团页面 = 嫉妬殿
+|官网 = https://www.pixiv.net/users/446006 Pixiv，https://twitter.com/sittomasuku X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-28
+|社团页面 = こけのむし処裏口
+|官网 = https://www.pixiv.net/users/6332385 Pixiv，https://twitter.com/R18kokeshi X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-29
+|社团页面 = Pop on Imaginary
+|官网 = https://ch.dlsite.com/pommu/profile/818585 官网，https://www.pixiv.net/users/13678408 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-30
+|社团页面 = 犬神軍団
+|官网 = https://twitter.com/Wolf_Walter0709 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-31
+|社团页面 = 狐の郵便屋
+|官网 = https://www.pixiv.net/users/802617 Pixiv，https://twitter.com/XAI_251375 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 花-32
+|社团页面 = お宮まいり
+|官网 = https://www.pixiv.net/users/1860823 Pixiv，https://twitter.com/onomiyaharuaki X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-01
+|社团页面 = 型K式
+|官网 = https://www.pixiv.net/users/90042 Pixiv，https://twitter.com/wagocolo X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-02
+|社团页面 = ギリギリ堂
+|官网 = https://www.pixiv.net/users/17973545 Pixiv，https://twitter.com/kirigirikiri X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-03
+|社团页面 = れしきランド
+|官网 = https://www.pixiv.net/users/79577634 Pixiv，https://twitter.com/konna_reshiki X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-04
+|社团页面 = 東方恋哀会
+|官网 = https://www.pixiv.net/users/26954195 Pixiv，https://twitter.com/painting4apple7 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-05
+|社团页面 = MSD-Works
+|官网 = https://twitter.com/yukari89mo X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-06
+|社团页面 = みやであり
+|官网 = https://www.pixiv.net/users/115119366 Pixiv，https://twitter.com/minatamisukoi X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-07
+|社团页面 = カゼアソビ
+|官网 = https://twitter.com/kazeasobi_2010 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-08
+|社团页面 = さといも牧場
+|官网 = https://www.pixiv.net/users/1936627 Pixiv，https://twitter.com/nyonyonba X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-09
+|社团页面 = ニセキノコモドキ
+|官网 = https://twitter.com/le16144 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-10
+|社团页面 = 完熟苺姫
+|官网 = https://www.pixiv.net/users/3875963 Pixiv，https://twitter.com/eichi_yuu X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-12
+|社团页面 = ドゥ・フォリア
+|官网 = https://twitter.com/choroattohani_ X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-13,14
+|社团页面 = 三乃宮家別邸
+|官网 = https://www.pixiv.net/users/30247214 Pixiv，https://twitter.com/nbaig03 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-15
+|社团页面 = 秋色すみか
+|官网 = https://www.pixiv.net/users/106430624 Pixiv，https://twitter.com/asumi276 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-16
+|社团页面 = 宵闇の夜空
+|官网 = https://twitter.com/yoiyaminoyozora X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-17
+|社团页面 = 砂と星と鯨
+|官网 = https://www.pixiv.net/users/3154218 Pixiv，https://twitter.com/kujiraxminato X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-18
+|社团页面 = 那智カラス
+|官网 = https://www.pixiv.net/users/759950 Pixiv，https://twitter.com/nekokigi X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-19,20
+|社团页面 = ＫＵＲＯＮＥＫＯ・ＷＯＲＫ’ｓ
+|官网 = https://www.pixiv.net/users/125332 Pixiv，https://twitter.com/kuroneko_works X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-21
+|社团页面 = 山伏制作所
+|官网 = https://twitter.com/BEER_AYAYA X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-22
+|社团页面 = 米うまい
+|官网 = https://www.pixiv.net/users/2628263 Pixiv，https://twitter.com/koara_y X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-23
+|社团页面 = 午前11時
+|官网 = https://www.pixiv.net/users/39360283 Pixiv，https://twitter.com/Kna28064212 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-24
+|社团页面 = ルーツ206
+|官网 = https://www.pixiv.net/users/1851412 Pixiv，https://twitter.com/ryuseinet X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-26
+|社团页面 = ええねん亭
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-27
+|社团页面 = ツキノヒカリ
+|官网 = https://twitter.com/lucy_tuki96rita X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-28
+|社团页面 = 迷言地帯
+|官网 = https://twitter.com/mashirogi X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-29,30
+|社团页面 = 木工野郎Ｉチーム
+|官网 = https://www.pixiv.net/users/2469609 Pixiv，https://twitter.com/itaojirou X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-31
+|社团页面 = ゲコ下戸下剋上
+|官网 = https://www.pixiv.net/users/109213408 Pixiv，https://twitter.com/bamyuda2570 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 風-32
+|社团页面 = 蛇苺
+|官网 = https://twitter.com/whorusan X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-01,02
+|社团页面 = クカチカ
+|官网 = https://www.pixiv.net/users/22241207 Pixiv，https://twitter.com/stk013 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-03
+|社团页面 = skysepia
+|官网 = https://twitter.com/tomo_hatopo X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-04
+|社团页面 = Anotec/MSO
+|官网 = https://www.pixiv.net/users/61426 Pixiv，https://twitter.com/cetona X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-05
+|社团页面 = ゆ～れる本舗
+|官网 = https://www.pixiv.net/users/50169137 Pixiv，https://twitter.com/shiki962 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-06
+|社团页面 = mic
+|官网 = https://twitter.com/mic02k113 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-07
+|社团页面 = チョコレートカンパニー
+|官网 = https://www.pixiv.net/users/859829 Pixiv，https://twitter.com/YaFactory X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-08
+|社团页面 = beryl
+|官网 = https://www.pixiv.net/users/8977948 Pixiv，https://twitter.com/sousaku_runasa X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-09
+|社团页面 = ペペロンチーと
+|官网 = https://www.melonbooks.co.jp/circle/index.php?circle_id=103156 官网，https://www.pixiv.net/users/3602826 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-10
+|社团页面 = Infrontia
+|官网 = https://www.studiomabo.jp/yamagata/ 官网，https://www.pixiv.net/users/95919 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-12
+|社团页面 = フィッグスクロー
+|官网 = https://www.pixiv.net/users/87654942 Pixiv，https://twitter.com/Ki__li__ X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-13,14
+|社团页面 = がんばれほんもうちゃん
+|官网 = https://www.pixiv.net/users/100550241 Pixiv，https://twitter.com/honmo_o X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-15
+|社团页面 = 重合性海産物
+|官网 = https://www.pixiv.net/users/121840974 Pixiv，https://twitter.com/enca_biniru X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-16
+|社团页面 = 錫色羽角
+|官网 = https://www.pixiv.net/users/87770765 Pixiv，https://twitter.com/Shira_wind X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-17
+|社团页面 = アル雀点五
+|官网 = https://www.pixiv.net/users/4120372 Pixiv，https://twitter.com/KoCyan64 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-18
+|社团页面 = あすたのりすく
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-19,20
+|社团页面 = かさぶらん科！
+|官网 = https://www.pixiv.net/users/9423987 Pixiv，https://twitter.com/animemania21106 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-21,22
+|社团页面 = 歌集
+|官网 = https://www.pixiv.net/users/21170759 Pixiv，https://twitter.com/UTADuki398 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-23
+|社团页面 = 玉桜楼
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-24
+|社团页面 = 虹色犬野郎
+|官网 = https://www.pixiv.net/users/3980544 Pixiv，https://twitter.com/wan495 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-25
+|社团页面 = M.R.F.
+|官网 = https://www.pixiv.net/users/4783045 Pixiv，http://pixiv.me/paranoid-lost Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-26
+|社团页面 = 甘味好きの神器
+|官网 = https://www.pixiv.net/users/105191652 Pixiv，https://twitter.com/tongusan_Su X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-27
+|社团页面 = ベルの巣
+|官网 = https://www.pixiv.net/users/3663553 Pixiv，https://twitter.com/berusuke_sanada X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-28
+|社团页面 = はるかなで
+|官网 = https://www.pixiv.net/users/139496 Pixiv，https://twitter.com/haruka_tsumugi X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-29,30
+|社团页面 = 白ビバコーヒー製作所。＋粗茶
+|官网 = https://www.pixiv.net/users/10210 Pixiv，https://twitter.com/socha1980 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = DS-31,32
+|社团页面 = 琉脈水系
+|官网 = https://www.pixiv.net/users/24180537 Pixiv，https://twitter.com/doggo_1d34 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-01
+|社团页面 = in the rabbit hole.
+|官网 = https://twitter.com/1R0HASU X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-02
+|社团页面 = 大伏怪堂
+|官网 = https://www.pixiv.net/users/40345455 Pixiv，https://twitter.com/hirokazukaku X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-03
+|社团页面 = 鏡乃国
+|官网 = https://www.pixiv.net/users/105641020 Pixiv，https://twitter.com/Sora_Souma900L X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-04
+|社团页面 = はらぺこレーシングサービス
+|官网 = https://twitter.com/rarasf_hrsuse20 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-05
+|社团页面 = 王立電脳騎士団
+|官网 = https://twitter.com/jyu_bei X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-06
+|社团页面 = 符彩音
+|官网 = https://www.pixiv.net/users/1612044 Pixiv，https://twitter.com/ameno_naka X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-07
+|社团页面 = flat white
+|官网 = https://www.pixiv.net/users/127579146 Pixiv，https://twitter.com/flat_white_m X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-08
+|社团页面 = Lunatic Sugar Atelier ～狂甘幻想工房～
+|官网 = https://twitter.com/lunasugar_at X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-09
+|社团页面 = 十二番街の妄想路
+|官网 = https://www.pixiv.net/users/43796 Pixiv，https://twitter.com/law_shi X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-10
+|社团页面 = うな重
+|官网 = https://www.melonbooks.co.jp/circle/index.php?circle_id=43946 官网，https://www.pixiv.net/users/7059299 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-12
+|社团页面 = DUO/Waltz
+|官网 = https://www.pixiv.net/users/470289 Pixiv，https://twitter.com/saifisu X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-13
+|社团页面 = 吉日良辰
+|官网 = https://www.pixiv.net/users/14616920 Pixiv，https://twitter.com/Polaris1167117 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-14
+|社团页面 = 白蛇
+|官网 = https://www.pixiv.net/users/40618217 Pixiv，https://twitter.com/omumu369 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-15
+|社团页面 = ベンゼン環アルデヒド
+|官网 = https://twitter.com/C6H6_R_CHO X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-16
+|社团页面 = K.K帝國
+|官网 = https://kkteikoku.wixsite.com/homepage 官网，https://www.pixiv.net/users/452874 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-17,18
+|社团页面 = スアリテスミ
+|官网 = https://www.pixiv.net/users/173260 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-19
+|社团页面 = 青布哇製作所
+|官网 = https://www.pixiv.net/users/45239569 Pixiv，https://twitter.com/Blue_Hawaii_KGS X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-20
+|社团页面 = カプリ箱
+|官网 = https://www.pixiv.net/users/17516127 Pixiv，https://twitter.com/capuriwa X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-21
+|社团页面 = はじけ組っ!
+|官网 = https://www.pixiv.net/users/3511014 Pixiv，https://twitter.com/a_hazike X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-22
+|社团页面 = 冷暗乾所で保存
+|官网 = https://www.pixiv.net/users/195511 Pixiv，https://twitter.com/mirag32 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-23
+|社团页面 = とばり湊
+|官网 = https://www.pixiv.net/users/736760 Pixiv，https://twitter.com/koyo_nui X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-24
+|社团页面 = ミニ山シュガー
+|官网 = https://www.pixiv.net/users/2564832 Pixiv，https://x.com/maru52n X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-25
+|社团页面 = Happy Drop
+|官网 = https://www.pixiv.net/users/413517 Pixiv，https://twitter.com/prtn_chan X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-26
+|社团页面 = おかしの星
+|官网 = https://xfolio.jp/portfolio/emimi 官网，https://www.pixiv.net/users/8879957 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-28
+|社团页面 = SASUKEの里
+|官网 = https://www.pixiv.net/users/74223 Pixiv，https://twitter.com/SASUKE_ssk X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-29,30
+|社团页面 = STUDIOはまち組
+|官网 = http://www.hamachikumi.com/mizuki/ 官网，https://www.pixiv.net/users/170 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-31
+|社团页面 = 人工生物販売店
+|官网 = https://twitter.com/ao_jinkoseibutu X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 弾-32
+|社团页面 = KUSANAGI-BLADE
+|官网 = https://twitter.com/kusanagiblade7 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-01,02
+|社团页面 = ノーランディア
+|官网 = https://twitter.com/ara_wo X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-03,04
+|社团页面 = 逸遊団
+|官网 = https://twitter.com/Its_you_dan X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-05,06
+|社团页面 = DreamStation
+|官网 = https://www.pixiv.net/users/685859 Pixiv，https://twitter.com/ds_sinobu X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-07,08
+|社团页面 = あぴゅあっ
+|官网 = https://x.com/apyuadayo X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-09,10
+|社团页面 = れあぶ
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-11,12
+|社团页面 = 果汁74%
+|官网 = https://twitter.com/nashikajyu X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-13,14
+|社团页面 = バントでホームラン
+|官网 = https://www.pixiv.net/users/465383 Pixiv，https://twitter.com/seputok09040904 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-15,16
+|社团页面 = LEAP -東方部-
+|官网 = https://twitter.com/otaku_huku X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-17,18
+|社团页面 = SUNHORIC
+|官网 = https://twitter.com/SUNHORIC7 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-19,20
+|社团页面 = 魔法堂★羽根つき
+|官网 = https://www.pixiv.net/users/590838 Pixiv，https://twitter.com/mahou_hane X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-21,22
+|社团页面 = 刺しゅうグッズ工房
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-23,24
+|社团页面 = どっぐているず
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-25,26
+|社团页面 = きっどているず
+|官网 = https://twitter.com/kidtales64 X，https://www.instagram.com/kidtales2023/ Instagram
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-27,28
+|社团页面 = ぱいそんきっど
+|官网 = https://www.pixiv.net/users/80703519 Pixiv，https://twitter.com/pythonkid2013 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-29,30
+|社团页面 = ぱいんとさいず
+|官网 = https://ci-en.dlsite.com/creator/3530 官网，https://www.pixiv.net/users/473403 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 天-31,32
+|社团页面 = 焼き鳥フェニックス
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-01
+|社团页面 = 彩りそぼろ丼
+|官网 = https://www.pixiv.net/users/4188695 Pixiv，https://twitter.com/soboro_art0 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-02
+|社团页面 = 苔こっこ
+|官网 = https://www.pixiv.net/users/33849907 Pixiv，https://twitter.com/kokekoke564 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-03,04
+|社团页面 = あぶら畑(ATOM)グランテッド
+|官网 = https://www.pixiv.net/users/16798951 Pixiv，https://twitter.com/Tetsu＿＿TTR X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-05,06
+|社团页面 = さくさくサブレ
+|官网 = https://www.pixiv.net/users/70164722 Pixiv，https://twitter.com/3310_335 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-07
+|社团页面 = 宵闇ますたーど
+|官网 = https://www.pixiv.net/users/37211151 Pixiv，https://twitter.com/Regu_gua X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-08
+|社团页面 = FoxLodge
+|官网 = https://twitter.com/kosya0925 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-09,10
+|社团页面 = aika's workshop
+|官网 = https://www.pixiv.net/users/7316360 Pixiv，https://twitter.com/aika_workshop X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-11,12
+|社团页面 = アトリエHerreria
+|官网 = https://twitter.com/Dai_Herreria X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-13
+|社团页面 = 東方@かみねんど
+|官网 = 
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-14
+|社团页面 = 夏芷屋 Natsushiya
+|官网 = https://www.pixiv.net/users/113216250 Pixiv，https://twitter.com/natsushi_ya X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-15
+|社团页面 = Crows
+|官网 = https://www.pixiv.net/users/116586712 Pixiv，https://twitter.com/lafhearn X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-16
+|社团页面 = あんこストロベリー
+|官网 = https://linktr.ee/dashimaki893?utm_source=linktree_profile_share&ltsid=a7c3357a-c730-404f-9137-196ec8902e49 官网，https://www.pixiv.net/users/1893293 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-17
+|社团页面 = Project ATM
+|官网 = https://twitter.com/takato_ X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-18
+|社团页面 = 水無月アルケミー
+|官网 = https://www.pixiv.net/users/295994 Pixiv，https://twitter.com/shino_0606 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-19,20
+|社团页面 = 梅之小町
+|官网 = https://xfolio.jp/portfolio/umedayodayodayo 官网，https://www.pixiv.net/users/12873498 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-21,22
+|社团页面 = あぴあぴ
+|官网 = https://note.com/sakura_creator/n/nd14c655e3c5c 官网，https://www.pixiv.net/users/110582953 Pixiv
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-23,24
+|社团页面 = さくら文楽団
+|官网 = https://note.com/sakura_creator/n/nd14c655e3c5c 官网，https://twitter.com/apiapi_circle X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-25,26
+|社团页面 = Crab of Babel
+|官网 = https://twitter.com/crabofbabel X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-27,28
+|社团页面 = 鞍天快急
+|官网 = https://www.pixiv.net/users/9971727 Pixiv，https://twitter.com/hankyu2301_0321 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-29
+|社团页面 = あとりえバルボン
+|官网 = https://www.pixiv.net/users/89199262 Pixiv，https://twitter.com/balbon0218 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-30
+|社团页面 = nekojam
+|官网 = https://www.pixiv.net/users/691397 Pixiv，https://twitter.com/mike_ne X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-31
+|社团页面 = あんころ餅出張所
+|官网 = https://www.pixiv.net/users/50645422 Pixiv，https://twitter.com/kenpi_imo01000 X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = 虹-32
+|社团页面 = 沢渡幻想結界―号外―
+|官网 = https://www.pixiv.net/users/92370030 Pixiv，https://twitter.com/KasaharaNobuyu X
+|宣传 = 
+|备注 = 
+}}
+{{摊位信息|
+|摊位编号 = EX-01-04
+|社团页面 = 先描塾
+|官网 = https://www.tiktok.com/@misopan64 官网，https://www.pixiv.net/users/902690 Pixiv
+|宣传 = 
+|备注 = 
+}}
+}}

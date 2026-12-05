@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 生成物 / 临时文件
+chk*.json
+tmp_*.py
+tmp_*.html
+输出-*/
+旧输出-*/
+*.zip
+
+# 编辑器 / 系统
+.workbuddy/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
