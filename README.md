@@ -46,6 +46,9 @@ python hamp2thb.py kyouto2026 --csv booths.csv --json event.json
 
 # 确认合摊后拆分（多个摊位号用分号隔开，因为摊位号自己带逗号）
 python hamp2thb.py kyouto2026 --split-dir out --split-booth "求-23,24;封-26"
+
+# 排除非社团条目（事务局、准备会之类）
+python hamp2thb.py kyouto2026 --exclude "事務局|準備会"
 ```
 
 常用参数：
@@ -60,8 +63,23 @@ python hamp2thb.py kyouto2026 --split-dir out --split-booth "求-23,24;封-26"
 | `--no-source` | 不写「摊位列表参考来源：」那一行 |
 | `--no-range` | 连号区间不展开，直接用 hamp 的摊位数 |
 | `--split-booth-number` | 摊位号拆成逐摊一行（默认照抄官方写法） |
+| `--split-booth "求-23,24;封-26"` | 只拆指定的摊位（确认合摊后用） |
+| `--split-joint` | 把所有候选都拆开（不推荐：团名里的 `&`／`×` 会被误拆） |
+| `--exclude REGEX` | 按正则排除社团（例：排除事务局类条目，见下） |
 | `--edition N` / `--title T` | 指定活动届数 / 模板标题 |
 | `--no-thbwiki` | 跳过词条匹配（离线、调试用） |
+
+## 项目结构
+
+```
+hamp2thb.py               主程序（抓取、匹配、生成、本地网页服务）
+启动网页.bat              Windows 双击启动网页界面
+examples/                 一份成品示例（文文第17届）
+CHANGELOG.md              版本记录
+LICENSE                   MIT
+```
+
+环境：Python 3.8+，无第三方依赖。
 
 ## 口径说明
 

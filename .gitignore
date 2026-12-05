@@ -4,16 +4,21 @@ __pycache__/
 *$py.class
 
 # 生成物 / 临时文件
+输出-*/
+旧输出-*/
 chk*.json
 tmp_*.py
 tmp_*.html
-输出-*/
-旧输出-*/
 *.zip
 
+# 本地工具（便携版 gh，不入库）
+.tools/
+
 # 编辑器 / 系统
-.workbuddy/
 .vscode/
 .idea/
 .DS_Store
 Thumbs.db
+
+# WorkBuddy 工作区
+.workbuddy/
