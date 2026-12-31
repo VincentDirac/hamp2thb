@@ -54,6 +54,12 @@ from typing import Any, Dict, List, Optional, Tuple
 
 API_URL = "https://api.hamp.ai/graphql"
 THB_API = "https://thwiki.cc/api.php"
+THB_BASE = "https://thwiki.cc/"
+
+
+def thb_page_url(page: str) -> str:
+    """摊位词条的浏览地址（逐段百分号编码，保留路径里的 /）。"""
+    return THB_BASE + urllib.parse.quote(page or "", safe="/")
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0 Safari/537.36")
 
@@ -1220,6 +1226,8 @@ def print_report(ev: EventData, groups: List[Group]) -> None:
         if len(groups) > 1 or g.page:
             line += "  " + (g.page or "（未匹配到词条）")
         print(line, file=sys.stderr)
+        if g.page:
+            print("    → %s" % thb_page_url(g.page), file=sys.stderr)
         if g.note:
             print("    · %s" % g.note, file=sys.stderr)
         if g.page and g.page_count and g.page_count != st["spaces"]:
@@ -1453,6 +1461,10 @@ input.mini:focus{outline:none;border-color:var(--accent)}
 .badge{display:inline-block;padding:1px 7px;border-radius:20px;background:var(--accent-soft);
   color:var(--accent);font-size:11.5px;margin-left:6px}
 .badge.warn{background:var(--warn-bg);color:var(--warn-text)}
+a.badge.link{text-decoration:none;cursor:pointer}
+a.badge.link:hover{box-shadow:inset 0 0 0 1px currentColor}
+#pageName a{color:var(--accent);text-decoration:none}
+#pageName a:hover{text-decoration:underline}
 .rowline{display:flex;gap:8px;align-items:center;padding:10px 12px;
   border-bottom:1px solid var(--line);display:none;color:var(--dim);font-size:12.5px}
 .jbox{border-bottom:1px solid var(--line);padding:9px 12px 8px;display:none;
@@ -1621,6 +1633,7 @@ const I18N = {
     "joint.split": "拆分", "joint.undo": "撤销",
     "meta.records": "{n} 条摊位记录",
     "meta.edition": "第 {n} 届 · {page}",
+    "meta.openPage": "在 THBWiki 打开摊位词条",
     "meta.dup": "同名社团重复占位，故记录数多于社团数",
     "meta.multi": "连摊 {n}",
     "meta.pagecount": "页面目前记载 {a} 摊，本次算出 {b} 摊（差 {d}），建议核对",
@@ -1669,6 +1682,7 @@ const I18N = {
     "joint.split": "Split", "joint.undo": "Undo",
     "meta.records": "{n} booth rows",
     "meta.edition": "Edition {n} · {page}",
+    "meta.openPage": "Open booth page on THBWiki",
     "meta.dup": "Duplicate circle names occupy several booths, so rows > circles",
     "meta.multi": "multi-space {n}",
     "meta.pagecount": "The page currently says {a} booths, this run computes {b} (diff {d}) — please verify",
@@ -1764,6 +1778,8 @@ async function run(){
   }
 }
 
+function pageUrl(p){ return 'https://thwiki.cc/' + String(p || '').split('/').map(encodeURIComponent).join('/'); }
+
 function buildGroupSelect(){
   const L = list(), sel = $('#grp');
   sel.innerHTML = L.map((g, i) =>
@@ -1779,7 +1795,12 @@ function render(){
   $('#s1').textContent = g.stats.spaces;
   $('#s2').textContent = g.stats.circles;
   $('#s3').textContent = g.stats.blocks;
-  $('#pageName').textContent = g.page || '';
+  const pn = $('#pageName');
+  if(g.page){
+    const u = pageUrl(g.page), tip = esc(t('meta.openPage'));
+    pn.innerHTML = '<a href="' + esc(u) + '" target="_blank" rel="noopener" title="' + tip + '">'
+      + esc(g.page) + ' ↗</a>';
+  }else pn.textContent = '';
 
   const m = $('#meta');
   m.style.display = 'block';
@@ -1788,7 +1809,8 @@ function render(){
     + (DATA.event.venue ? '　' + esc(DATA.event.venue) : '')
     + '　<span class="badge">' + esc(g.name) + '</span>'
     + '　<span class="badge">' + t('meta.records', {n: g.circles.length}) + '</span>';
-  if(g.page) html += '　<span class="badge">' + t('meta.edition', {n: esc(g.edition || '?'), page: esc(g.page)}) + '</span>';
+  if(g.page) html += '　<a class="badge link" href="' + esc(pageUrl(g.page)) + '" target="_blank" rel="noopener" title="'
+    + esc(t('meta.openPage')) + '">' + t('meta.edition', {n: esc(g.edition || '?'), page: esc(g.page)}) + ' ↗</a>';
   if(g.note) html += '<div style="margin-top:6px;color:var(--warn)">' + esc(g.note) + '</div>';
   if(g.stats.entries !== g.stats.circles)
     html += '　<span style="color:var(--dim)">' + t('meta.dup') + '</span>';
