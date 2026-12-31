@@ -58,7 +58,7 @@ python hamp2thb.py kyouto2026 --exclude "事務局|準備会"
 | `--split` / `--split-dir DIR` | 按子活动分别输出到 stdout / 多个文件 |
 | `--sort auto\|natural\|none` | 排序：区块顺序（默认）/ 摊位号 / 原始顺序 |
 | `--sites N` | 每个社团最多几个官网链接（官网 > Pixiv > X） |
-| `--compact` | 精简列（不出宣传、备注） |
+| `--compact` | 精简列（省略空的官网、宣传、备注行；拆分合摊时备注有内容会保留） |
 | `--no-site` | 不输出官网列 |
 | `--no-source` | 不写「摊位列表参考来源：」那一行 |
 | `--no-range` | 连号区间不展开，直接用 hamp 的摊位数 |

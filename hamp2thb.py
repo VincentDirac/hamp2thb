@@ -586,14 +586,24 @@ def hamp_url(slug: str, sub: str = "") -> str:
 
 
 def _url_ok(url: str) -> bool:
-    """过滤空链接和「只有域名」的占位链接（如 https://twitter.com/）。"""
+    """过滤空链接、「只有域名」和「编号为 0」的占位链接。
+
+    hamp 对没填主页的社团会给 `https://www.pixiv.net/users/0`、
+    `https://twitter.com/0` 这类编号为 0 的地址，看着像正常链接，
+    写进摊位表就是死链，所以末段为 0 的一律当作没填。
+    """
     u = (url or "").strip()
     if not u.lower().startswith("http"):
         return False
     p = urllib.parse.urlparse(u)
     if not p.netloc:
         return False
-    return p.path.strip("/") != "" or bool(p.query)
+    if p.path.strip("/") == "" and not p.query:
+        return False
+    segs = [s for s in p.path.split("/") if s]
+    if segs and segs[-1] == "0" and not p.query:
+        return False
+    return True
 
 
 def _merge_urls(ec: Dict[str, Any]) -> List[Dict[str, Any]]:
@@ -1069,6 +1079,8 @@ def build_wikitext(circles: List[Circle], edition: str = "", title: str = "",
             block.append("|官网 = %s" % site_field)
         if not compact:
             block.append("|宣传 = ")
+        # 精简模式只省略空的宣传/备注；拆分合摊时备注里有「与[[X]]合摊」，不能丢
+        if c.remark or not compact:
             block.append("|备注 = %s" % c.remark)
         block.append("}}")
         out.append("\n".join(block))
@@ -2069,7 +2081,7 @@ def main(argv: Optional[List[str]] = None) -> int:
                    help="每条最多填几个官网链接（默认 2，按 官网>Pixiv>Twitter/X 排序；0=不限）")
     p.add_argument("--title", default="", help="填写 |标题 = （默认不输出，即「摊位信息」）")
     p.add_argument("--compact", action="store_true",
-                   help="省略空的 官网/宣传/备注 行，代码更短")
+                   help="省略空的 官网/宣传/备注 行，代码更短（拆分合摊时备注里有内容，会保留）")
     p.add_argument("--edition", default="",
                    help="手工指定「活动届数」，会覆盖自动匹配结果")
     p.add_argument("--no-thbwiki", action="store_true",
