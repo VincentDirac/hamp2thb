@@ -1389,10 +1389,11 @@ header{padding:16px 24px 13px;border-bottom:1px solid var(--line);background:var
 h1{margin:0;font-size:17px;font-weight:650;letter-spacing:.2px}
 h1 .ai{color:var(--accent)}
 .sub{margin-top:4px;color:var(--dim);font-size:12.5px;max-width:860px}
-.tools{margin-left:auto;display:flex;gap:6px;flex:0 0 auto}
-button.tog{padding:5px 10px;font-size:12px;border-radius:6px;background:transparent;
-  color:var(--dim);border:1px solid var(--line)}
-button.tog:hover{color:var(--accent);border-color:var(--accent)}
+.tools{margin-left:auto;display:flex;gap:10px;flex:0 0 auto;align-items:center;flex-wrap:wrap}
+.pick{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--dim);white-space:nowrap}
+.pick select{padding:5px 8px;font-size:12px;border-radius:6px;background:var(--input);
+  color:var(--text);border:1px solid var(--line);font-family:inherit;cursor:pointer}
+.pick select:hover,.pick select:focus{border-color:var(--accent);outline:none}
 .wrap{display:flex;gap:16px;padding:16px 24px;align-items:flex-start;flex-wrap:wrap}
 @media (min-width:1100px){.wrap{align-items:stretch}}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px}
@@ -1468,8 +1469,19 @@ footer .sep{opacity:.5}
       <div class="sub" data-i18n="sub"></div>
     </div>
     <div class="tools">
-      <button class="tog" id="lang" title="Switch language / 切换语言">EN</button>
-      <button class="tog" id="theme" data-i18n="theme.auto" title="Theme: System / Light / Dark">跟随浏览器</button>
+      <label class="pick"><span data-i18n="pick.lang">语言</span>
+        <select id="lang">
+          <option value="zh">中文</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+      <label class="pick"><span data-i18n="pick.theme">主题</span>
+        <select id="theme">
+          <option value="auto" data-i18n="theme.auto">跟随浏览器</option>
+          <option value="light" data-i18n="theme.light">浅色</option>
+          <option value="dark" data-i18n="theme.dark">深色</option>
+        </select>
+      </label>
     </div>
   </div>
 </header>
@@ -1598,6 +1610,7 @@ const I18N = {
     "meta.multi": "连摊 {n}",
     "meta.pagecount": "页面目前记载 {a} 摊，本次算出 {b} 摊（差 {d}），建议核对",
     "meta.more": "…共 {n} 条",
+    "pick.lang": "语言", "pick.theme": "主题",
     "theme.auto": "跟随浏览器", "theme.light": "浅色", "theme.dark": "深色",
     "theme.title": "主题：跟随浏览器 / 浅色 / 深色",
     "err.fetch": "抓取失败：{msg}", "err.split": "拆分失败：{msg}",
@@ -1637,6 +1650,7 @@ const I18N = {
     "meta.multi": "multi-space {n}",
     "meta.pagecount": "The page currently says {a} booths, this run computes {b} (diff {d}) — please verify",
     "meta.more": "…{n} total",
+    "pick.lang": "Language", "pick.theme": "Theme",
     "theme.auto": "System", "theme.light": "Light", "theme.dark": "Dark",
     "theme.title": "Theme: System / Light / Dark",
     "err.fetch": "Fetch failed: {msg}", "err.split": "Split failed: {msg}",
@@ -1657,7 +1671,7 @@ function applyLang(){
   document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.getAttribute('data-i18n')); });
   document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.getAttribute('data-i18n-ph')); });
   document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.getAttribute('data-i18n-title')); });
-  $('#lang').textContent = LANG === 'zh' ? 'EN' : '中文';
+  $('#lang').value = LANG;
   $('#theme').title = t('theme.title');
   if(DATA) { buildGroupSelect(); render(); }
 }
@@ -1673,17 +1687,11 @@ function applyTheme(pref){
   if(pref !== 'light' && pref !== 'dark') pref = 'auto';
   const mode = pref === 'auto' ? (DARK_MQ.matches ? 'dark' : 'light') : pref;
   document.documentElement.dataset.theme = mode;
-  $('#theme').setAttribute('data-i18n', 'theme.' + pref);
+  $('#theme').value = pref;
   $('#theme').title = t('theme.title');
-  $('#theme').textContent = t('theme.' + pref);
 }
-$('#lang').onclick = () => { LANG = LANG === 'zh' ? 'en' : 'zh'; localStorage.setItem('lang', LANG); applyLang(); };
-$('#theme').onclick = () => {
-  const order = ['auto', 'light', 'dark'];
-  const next = order[(order.indexOf(themePref()) + 1) % order.length];
-  localStorage.setItem(THEME_KEY, next);
-  applyTheme(next);
-};
+$('#lang').onchange = (e) => { LANG = e.target.value === 'en' ? 'en' : 'zh'; localStorage.setItem('lang', LANG); applyLang(); };
+$('#theme').onchange = (e) => { localStorage.setItem(THEME_KEY, e.target.value); applyTheme(e.target.value); };
 if(DARK_MQ.addEventListener) DARK_MQ.addEventListener('change', () => { if(themePref() === 'auto') applyTheme('auto'); });
 else if(DARK_MQ.addListener) DARK_MQ.addListener(() => { if(themePref() === 'auto') applyTheme('auto'); });
 applyTheme(themePref());
