@@ -19,7 +19,7 @@
 - **摊位数 / 社团数分开算**：连摊、连号区间按实际格数计摊；社团按名字去重
 - **合摊只当候选，不自动拆**：团名里的 `& + / ×` 完全可能就是名字本身，程序列出候选并用「现有页面同摊位号的行数」当旁证，由人一键拆分
 - **本地网页界面**：右上角下拉框选择主题（跟随浏览器/浅色/深色，默认跟随浏览器）与语言（中文/English），左表右代码，可复制、可下载
-- **零依赖**：只用 Python 3.8+ 标准库
+- **零依赖**：只用 Python 3.8+ 标准库；另提供免装 Python 的单文件 `hamp2thb.exe`（Releases 下载）
 
 ## 快速开始
 
@@ -31,6 +31,18 @@ python hamp2thb.py --serve
 浏览器里粘贴展会链接（如 `https://hamp.ai/event/kyouto2026`），右侧即出 wikitext。
 
 黑窗口不要关，关掉服务就停了；重复双击只会再开一个浏览器页，不会起第二个服务。
+
+### 免安装 exe（Windows，不需要装 Python）
+
+从 [Releases](https://github.com/VincentDirac/hamp2thb/releases) 下载 `hamp2thb.exe`，**双击**即打开网页界面（没有任何参数时默认启动网页服务并打开浏览器），用法与脚本版完全一致：
+
+```
+hamp2thb.exe                       ← 双击：打开网页界面
+hamp2thb.exe kyouto2026 --split-dir 输出-京都合同2026
+hamp2thb.exe --help
+```
+
+自己打包：装好 Python 与 `pip install pyinstaller` 后双击 `build_exe.bat`，产物在 `dist\hamp2thb.exe`（单文件约 9 MB）。
 
 ## 命令行
 
@@ -74,6 +86,7 @@ python hamp2thb.py kyouto2026 --exclude "事務局|準備会"
 ```
 hamp2thb.py               主程序（抓取、匹配、生成、本地网页服务）
 启动网页.bat              Windows 双击启动网页界面
+build_exe.bat             用 PyInstaller 打包成单文件 hamp2thb.exe
 examples/                 一份成品示例（文文第17届）
 CHANGELOG.md              版本记录
 LICENSE                   MIT
@@ -131,5 +144,9 @@ following the system by default (System / Light / Dark) and a zh/en toggle.
 python hamp2thb.py --serve          # local web UI
 python hamp2thb.py kyouto2026 --split-dir out
 ```
+
+On Windows, a standalone `hamp2thb.exe` (no Python needed) is attached to
+[Releases](https://github.com/VincentDirac/hamp2thb/releases); double-click it to
+open the web UI, or pass the same CLI arguments as the script.
 
 MIT License · by VincentDirac

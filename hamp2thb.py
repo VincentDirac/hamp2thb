@@ -2145,7 +2145,8 @@ def run_server(port: int, open_browser: bool) -> int:
     try:
         srv = _Server(("127.0.0.1", port), Handler)
     except OSError:
-        print("端口 %d 被别的程序占用。换个端口：python hamp2thb.py --serve --port 8770" % port,
+        cmd = "hamp2thb.exe" if _is_frozen() else "python hamp2thb.py"
+        print("端口 %d 被别的程序占用。换个端口：%s --serve --port 8770" % (port, cmd),
               file=sys.stderr)
         return 2
     print("服务已启动：%s  （Ctrl+C 结束）" % url, flush=True)
@@ -2161,6 +2162,11 @@ def run_server(port: int, open_browser: bool) -> int:
 
 
 # --------------------------------------------------------------------------
+
+def _is_frozen() -> bool:
+    """是否运行在 PyInstaller 打出的 exe 里。"""
+    return bool(getattr(sys, "frozen", False))
+
 
 def main(argv: Optional[List[str]] = None) -> int:
     try:
@@ -2214,7 +2220,8 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     args = p.parse_args(argv)
 
-    if args.serve:
+    # 打包成 exe 后直接双击（没有任何参数）默认打开网页界面；脚本模式仍打印帮助
+    if args.serve or (not args.target and _is_frozen()):
         return run_server(args.port, not args.no_browser)
     if not args.target:
         p.print_help()
@@ -2227,4 +2234,11 @@ def main(argv: Optional[List[str]] = None) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    _code = main()
+    # exe 双击启动失败（如端口被占）时停一下，别让黑窗口一闪而过
+    if _is_frozen() and not sys.argv[1:] and _code not in (0,):
+        try:
+            input("\n按回车键退出…")
+        except Exception:
+            pass
+    sys.exit(_code)

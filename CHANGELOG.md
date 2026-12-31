@@ -45,3 +45,4 @@
 - `--split-dir` 一次导出多份、`--csv` / `--json` 数据导出
 - `--split-booth "求-23,24;封-26"` 指定摊位拆分（分号分隔）
 - `--version` 输出 `hamp2thb 1.0.0 by VincentDirac`
+- Windows 单文件 exe（PyInstaller 打包，免装 Python；双击默认打开网页界面）；`build_exe.bat` 一键重建

@@ -4,6 +4,9 @@ __pycache__/
 *$py.class
 
 # 生成物 / 临时文件
+build/
+dist/
+*.spec
 输出-*/
 旧输出-*/
 chk*.json
