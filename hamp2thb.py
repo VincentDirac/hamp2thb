@@ -741,6 +741,27 @@ _JOINT_RULES: List[Tuple["re.Pattern[str]", str, str]] = [
 _WORD_RE = re.compile(r"[0-9A-Za-z\u3040-\u30ff\u3400-\u9fff]")
 
 
+def _split_keep_edges(rx: "re.Pattern[str]", name: str) -> List[str]:
+    """按分隔符切开团名，但只切「两侧都还有内容」的位置。
+
+    出现在开头或结尾的分隔符属于相邻团名本身，不当作拆点：
+    「常葉日和＆LOW＋」里的 ＋ 在末尾，结果是 常葉日和 / LOW＋，而不是把 ＋ 丢掉。
+    """
+    parts: List[str] = []
+    buf = ""
+    pos = 0
+    for m in rx.finditer(name):
+        buf += name[pos:m.start()]
+        pos = m.end()
+        if _WORD_RE.search(buf) and _WORD_RE.search(name[pos:]):
+            parts.append(buf)
+            buf = ""
+        else:
+            buf += m.group(0)
+    parts.append(buf + name[pos:])
+    return [p.strip() for p in parts if p.strip()]
+
+
 def joint_hint(name: str) -> Optional[Dict[str, Any]]:
     """判断社团名是否「可能」是合摊，返回命中的规则与拆分建议。
 
@@ -749,9 +770,8 @@ def joint_hint(name: str) -> Optional[Dict[str, Any]]:
     for rx, label, conf in _JOINT_RULES:
         if not rx.search(name or ""):
             continue
-        parts = [p.strip() for p in rx.split(name) if p and p.strip()]
         # 纯标点（「でんき煌々と。」里的「。」）不算一家社团
-        parts = [p for p in parts if _WORD_RE.search(p)]
+        parts = [p for p in _split_keep_edges(rx, name) if _WORD_RE.search(p)]
         if len(parts) < 2:
             continue
         return {"parts": parts, "reason": label, "confidence": conf}
