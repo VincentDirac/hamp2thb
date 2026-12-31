@@ -1469,7 +1469,7 @@ footer .sep{opacity:.5}
     </div>
     <div class="tools">
       <button class="tog" id="lang" title="Switch language / 切换语言">EN</button>
-      <button class="tog" id="theme" data-i18n="theme.toDark">深色</button>
+      <button class="tog" id="theme" data-i18n="theme.auto" title="Theme: System / Light / Dark">跟随浏览器</button>
     </div>
   </div>
 </header>
@@ -1598,7 +1598,8 @@ const I18N = {
     "meta.multi": "连摊 {n}",
     "meta.pagecount": "页面目前记载 {a} 摊，本次算出 {b} 摊（差 {d}），建议核对",
     "meta.more": "…共 {n} 条",
-    "theme.toDark": "深色", "theme.toLight": "浅色",
+    "theme.auto": "跟随浏览器", "theme.light": "浅色", "theme.dark": "深色",
+    "theme.title": "主题：跟随浏览器 / 浅色 / 深色",
     "err.fetch": "抓取失败：{msg}", "err.split": "拆分失败：{msg}",
     "footer.by": "作者", "footer.license": "MIT License"
   },
@@ -1636,7 +1637,8 @@ const I18N = {
     "meta.multi": "multi-space {n}",
     "meta.pagecount": "The page currently says {a} booths, this run computes {b} (diff {d}) — please verify",
     "meta.more": "…{n} total",
-    "theme.toDark": "Dark", "theme.toLight": "Light",
+    "theme.auto": "System", "theme.light": "Light", "theme.dark": "Dark",
+    "theme.title": "Theme: System / Light / Dark",
     "err.fetch": "Fetch failed: {msg}", "err.split": "Split failed: {msg}",
     "footer.by": "by", "footer.license": "MIT License"
   }
@@ -1656,19 +1658,35 @@ function applyLang(){
   document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.getAttribute('data-i18n-ph')); });
   document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.getAttribute('data-i18n-title')); });
   $('#lang').textContent = LANG === 'zh' ? 'EN' : '中文';
-  $('#theme').textContent = document.documentElement.dataset.theme === 'dark' ? t('theme.toLight') : t('theme.toDark');
+  $('#theme').title = t('theme.title');
   if(DATA) { buildGroupSelect(); render(); }
 }
 
-function applyTheme(mode){
-  document.documentElement.dataset.theme = mode;
-  localStorage.setItem('theme', mode);
-  $('#theme').textContent = mode === 'dark' ? t('theme.toLight') : t('theme.toDark');
+// 主题三态：auto（跟随浏览器）/ light / dark，默认 auto
+const THEME_KEY = 'themePref';
+const DARK_MQ = matchMedia('(prefers-color-scheme: dark)');
+function themePref(){
+  const v = localStorage.getItem(THEME_KEY);
+  return (v === 'light' || v === 'dark') ? v : 'auto';
 }
-
+function applyTheme(pref){
+  if(pref !== 'light' && pref !== 'dark') pref = 'auto';
+  const mode = pref === 'auto' ? (DARK_MQ.matches ? 'dark' : 'light') : pref;
+  document.documentElement.dataset.theme = mode;
+  $('#theme').setAttribute('data-i18n', 'theme.' + pref);
+  $('#theme').title = t('theme.title');
+  $('#theme').textContent = t('theme.' + pref);
+}
 $('#lang').onclick = () => { LANG = LANG === 'zh' ? 'en' : 'zh'; localStorage.setItem('lang', LANG); applyLang(); };
-$('#theme').onclick = () => applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
-applyTheme(localStorage.getItem('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+$('#theme').onclick = () => {
+  const order = ['auto', 'light', 'dark'];
+  const next = order[(order.indexOf(themePref()) + 1) % order.length];
+  localStorage.setItem(THEME_KEY, next);
+  applyTheme(next);
+};
+if(DARK_MQ.addEventListener) DARK_MQ.addEventListener('change', () => { if(themePref() === 'auto') applyTheme('auto'); });
+else if(DARK_MQ.addListener) DARK_MQ.addListener(() => { if(themePref() === 'auto') applyTheme('auto'); });
+applyTheme(themePref());
 applyLang();
 
 function list(){

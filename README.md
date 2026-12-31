@@ -18,7 +18,7 @@
 - **照抄官方写法**：摊位号 `文-01,02`、`EX-01-04`、`弾1`、`火1,2` 原样输出，不补零、不改逗号/连字符
 - **摊位数 / 社团数分开算**：连摊、连号区间按实际格数计摊；社团按名字去重
 - **合摊只当候选，不自动拆**：团名里的 `& + / ×` 完全可能就是名字本身，程序列出候选并用「现有页面同摊位号的行数」当旁证，由人一键拆分
-- **本地网页界面**：暗色/浅色、中英文一键切换，左表右代码，可复制、可下载
+- **本地网页界面**：主题三态（跟随浏览器/浅色/深色，默认跟随浏览器）、中英文一键切换，左表右代码，可复制、可下载
 - **零依赖**：只用 Python 3.8+ 标准库
 
 ## 快速开始
@@ -122,8 +122,8 @@ LICENSE                   MIT
 `hamp2thb` converts booth lists from [hamp.ai](https://hamp.ai) events into
 THBWiki's current `{{摊位列表}}` wikitext, splitting multi-event conventions by
 sub-event, matching the right wiki page/edition, and counting booths and circles
-separately. Pure Python 3.8+ standard library, plus a local web UI with dark mode
-and Chinese/English toggle.
+separately. Pure Python 3.8+ standard library, plus a local web UI with theme
+following the system by default (System / Light / Dark) and a zh/en toggle.
 
 ```bash
 python hamp2thb.py --serve          # local web UI
