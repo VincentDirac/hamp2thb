@@ -717,24 +717,37 @@ def _to_circle(raw: Dict[str, Any], sub: str = "") -> Optional[Circle]:
 # 这些分隔符既可能是合摊，也可能只是社名的一部分
 # （「疲弊倶楽部&くりきんどりる」「A/B」「×」都可能本身就是一个团名），
 # 所以只做候选提示，绝不自动拆分。
-_JOINT_RULES: List[Tuple["re.Pattern[str]", str, str]] = [
-    (re.compile(r"\s*[＆＋]\s*"), "全角分隔符", "高"),
-    (re.compile(r"\s+&\s+"), "空格 & 空格", "高"),
-    (re.compile(r"\s*、\s*"), "顿号", "中"),
-    (re.compile(r"\s+[x×✕]\s+", re.I), "空格 x / ×", "中"),
-    (re.compile(r"\s+(?:vs\.?|and|or|with)\s+", re.I), "英文连词", "中"),
-    (re.compile(r"\s*／\s*"), "全角斜杠", "中"),
-    (re.compile(r"\s+/\s+"), "空格斜杠", "中"),
-    (re.compile(r"\s*，\s*"), "全角逗号", "中"),
-    (re.compile(r"&"), "裸 &", "低"),
-    (re.compile(r"/"), "裸 /", "低"),
-    (re.compile(r"\s*,\s*"), "半角逗号", "低"),
+#
+# 每条规则 = (正则, 机器可读的键, 中文说明, 置信度)。
+# 置信度评估依据：
+#   高 — 几乎只用在「两家并列」的写法：全角 ＆、两侧留空格的 &。
+#   中 — 多数是并列，但单个团名也会用：全角 ＋（常作名字后缀，如「LOW＋」）、
+#        顿号、两侧空格的 x/×（合作）、vs、两侧空格的斜杠、逗号（全角/半角）、裸 &。
+#   低 — 更可能是团名本身的一部分：and/or/with 等英文短语、全角 ／、裸 /、
+#        间隔号 ・（外文名音节分隔）、と（日文里常出现在普通词组中）。
+_JOINT_RULES: List[Tuple["re.Pattern[str]", str, str, str]] = [
+    (re.compile(r"\s*[＆]\s*"), "fw_amp", "全角 ＆", "高"),
+    (re.compile(r"\s+&\s+"), "amp_spaced", "空格 & 空格", "高"),
+    (re.compile(r"\s*[＋]\s*"), "fw_plus", "全角 ＋", "中"),
+    (re.compile(r"\s*、\s*"), "comma_ja", "顿号「、」", "中"),
+    (re.compile(r"\s+[x×✕]\s+", re.I), "x_space", "空格 x / ×", "中"),
+    (re.compile(r"\s+vs\.?\s+", re.I), "vs", "vs（对决）", "中"),
+    (re.compile(r"\s+/\s+"), "slash_spaced", "空格斜杠", "中"),
+    (re.compile(r"\s*，\s*"), "fw_comma", "全角逗号 ，", "中"),
+    (re.compile(r"\s*,\s*"), "comma", "半角逗号 ,", "中"),
+    (re.compile(r"&"), "amp", "裸 &", "中"),
+    (re.compile(r"\s+(?:and|or|with)\s+", re.I), "conj", "英文连词 and/or/with", "低"),
+    (re.compile(r"\s*／\s*"), "fw_slash", "全角斜杠 ／", "低"),
+    (re.compile(r"/"), "slash", "裸 /", "低"),
     # 间隔号多用于外文名的音节分隔（マエリベリー・レストラン），也可能连着两家
-    (re.compile(r"\s*[・·･]\s*"), "间隔号", "低"),
+    (re.compile(r"\s*[・·･]\s*"), "dot", "间隔号 ・", "低"),
     # 「AとB」的 と 只在两侧都不是平假名时才当连接词，否则会切碎
     # 「にゃんとかしたい」「はにーぽけっと」这类正常团名
-    (re.compile(r"(?<=[^\u3041-\u3096])と(?=[^\u3041-\u3096])"), "と（日文和）", "低"),
+    (re.compile(r"(?<=[^\u3041-\u3096])と(?=[^\u3041-\u3096])"), "to", "と（日文和）", "低"),
 ]
+
+_CONF_KEY = {"高": "high", "中": "mid", "低": "low"}
+_CONF_RANK = {"高": 3, "中": 2, "低": 1}
 
 
 # 判断「这一段是不是社团名」：至少含一个假名／汉字／字母／数字
@@ -767,14 +780,15 @@ def joint_hint(name: str) -> Optional[Dict[str, Any]]:
 
     只按分隔符切成若干段，不做任何语义判断——是否真的两家，交给人看。
     """
-    for rx, label, conf in _JOINT_RULES:
+    for rx, key, label, conf in _JOINT_RULES:
         if not rx.search(name or ""):
             continue
         # 纯标点（「でんき煌々と。」里的「。」）不算一家社团
         parts = [p for p in _split_keep_edges(rx, name) if _WORD_RE.search(p)]
         if len(parts) < 2:
             continue
-        return {"parts": parts, "reason": label, "confidence": conf}
+        return {"parts": parts, "reason": label, "reason_key": key,
+                "confidence": conf, "conf_key": _CONF_KEY[conf]}
     return None
 
 
@@ -827,6 +841,7 @@ def annotate_joints(joints: List[Dict[str, Any]],
     """给每个候选补上「现有页面怎么写的」证据，供人工一眼判断。"""
     for j in joints:
         rows = page_rows.get(_booth_key(j.get("booth") or "")) or []
+        j["page_rows"] = len(rows)
         if len(rows) >= 2:
             j["page_hint"] = "现有页面此处有 %d 行，倾向合摊" % len(rows)
             j["verdict"] = "likely"
@@ -1613,6 +1628,14 @@ const I18N = {
     "pick.lang": "语言", "pick.theme": "主题",
     "theme.auto": "跟随浏览器", "theme.light": "浅色", "theme.dark": "深色",
     "theme.title": "主题：跟随浏览器 / 浅色 / 深色",
+    "joint.ev.likely": "现有页面此处有 {n} 行，倾向合摊",
+    "joint.ev.unlikely": "现有页面此处只有 1 行，可能只是团名带分隔符",
+    "jc.high": "高", "jc.mid": "中", "jc.low": "低",
+    "jr.fw_amp": "全角 ＆", "jr.amp_spaced": "空格 & 空格", "jr.fw_plus": "全角 ＋",
+    "jr.comma_ja": "顿号「、」", "jr.x_space": "空格 x / ×", "jr.vs": "vs（对决）",
+    "jr.slash_spaced": "空格斜杠", "jr.fw_comma": "全角逗号 ，", "jr.comma": "半角逗号 ,",
+    "jr.amp": "裸 &", "jr.conj": "英文连词 and/or/with", "jr.fw_slash": "全角斜杠 ／",
+    "jr.slash": "裸 /", "jr.dot": "间隔号 ・", "jr.to": "と（日文和）",
     "err.fetch": "抓取失败：{msg}", "err.split": "拆分失败：{msg}",
     "footer.by": "作者", "footer.license": "MIT License"
   },
@@ -1653,6 +1676,14 @@ const I18N = {
     "pick.lang": "Language", "pick.theme": "Theme",
     "theme.auto": "System", "theme.light": "Light", "theme.dark": "Dark",
     "theme.title": "Theme: System / Light / Dark",
+    "joint.ev.likely": "Existing page has {n} rows here — likely a joint booth",
+    "joint.ev.unlikely": "Existing page has only 1 row here — may just be a name containing this separator",
+    "jc.high": "High", "jc.mid": "Medium", "jc.low": "Low",
+    "jr.fw_amp": "Full-width ＆", "jr.amp_spaced": "Spaced &", "jr.fw_plus": "Full-width ＋",
+    "jr.comma_ja": "Ideographic comma 、", "jr.x_space": "Spaced x / ×", "jr.vs": "vs",
+    "jr.slash_spaced": "Spaced slash", "jr.fw_comma": "Full-width comma ，", "jr.comma": "Comma ,",
+    "jr.amp": "Bare &", "jr.conj": "and / or / with", "jr.fw_slash": "Full-width slash ／",
+    "jr.slash": "Bare /", "jr.dot": "Middle dot ・", "jr.to": "と (Japanese “and”)",
     "err.fetch": "Fetch failed: {msg}", "err.split": "Split failed: {msg}",
     "footer.by": "by", "footer.license": "MIT License"
   }
@@ -1794,17 +1825,20 @@ function render(){
   renderJoints(g);
 }
 
-const RANK = {'高': 3, '中': 2, '低': 1};
+const RANK = {high: 3, mid: 2, low: 1};
+function jconf(j){ return j.conf_key || ''; }
+function jreason(j){ const k = 'jr.' + (j.reason_key || ''); const s = j.reason_key ? t(k) : ''; return (s && s !== k) ? s : (j.reason || ''); }
+function jlikely(j){ return j.verdict === 'likely'; }
 
 function renderJoints(g){
-  const all = (g.joints || []).slice().sort((a, b) => (RANK[b.confidence] || 0) - (RANK[a.confidence] || 0));
+  const all = (g.joints || []).slice().sort((a, b) => (RANK[jconf(b)] || 0) - (RANK[jconf(a)] || 0));
   const box = $('#jbox');
   if(!all.length){ box.style.display = 'none'; return; }
   box.style.display = 'block';
   const cnt = {h: 0, m: 0, l: 0};
-  all.forEach(j => { if(j.confidence === '高') cnt.h++; else if(j.confidence === '中') cnt.m++; else cnt.l++; });
+  all.forEach(j => { if(jconf(j) === 'high') cnt.h++; else if(jconf(j) === 'mid') cnt.m++; else cnt.l++; });
   const min = $('#jf').value;
-  const js = all.filter(j => min === 'all' || (min === 'mid' ? (RANK[j.confidence] || 0) >= 2 : (RANK[j.confidence] || 0) >= 3));
+  const js = all.filter(j => min === 'all' || (min === 'mid' ? (RANK[jconf(j)] || 0) >= 2 : (RANK[jconf(j)] || 0) >= 3));
   const done = all.filter(j => j.split).length;
   const merged = (DATA.groups.length > 1 && $('#split').checked === false);
   let sum = t('joint.sum', {n: all.length, h: cnt.h, m: cnt.m, l: cnt.l});
@@ -1813,9 +1847,13 @@ function renderJoints(g){
   if(merged) sum += t('joint.merged');
   $('#jsum').textContent = sum;
   $('#jlist').innerHTML = js.map(j => {
-    const ev = j.page_hint
+    let evTxt = '';
+    if(j.page_rows >= 2) evTxt = t('joint.ev.likely', {n: j.page_rows});
+    else if(j.page_rows === 1) evTxt = t('joint.ev.unlikely');
+    else if(j.page_hint) evTxt = j.page_hint;
+    const ev = evTxt
       ? '<span class="ev ' + (j.verdict === 'likely' ? 'yes' : (j.verdict === 'unlikely' ? 'no' : ''))
-        + '">' + esc(j.page_hint) + '</span>' : '';
+        + '">' + esc(evTxt) + '</span>' : '';
     let btn = '';
     if(!merged){
       btn = j.split
@@ -1824,7 +1862,7 @@ function renderJoints(g){
     }
     return '<div class="jitem"><span class="b">' + esc(j.booth) + '</span>'
       + '<span class="n" title="' + esc(j.name) + '">' + esc(j.name) + '</span>'
-      + '<span class="why">' + esc(j.reason) + ' · ' + esc(j.confidence) + '</span>'
+      + '<span class="why">' + esc(jreason(j)) + ' · ' + esc(t('jc.' + jconf(j))) + '</span>'
       + ev + btn + '</div>';
   }).join('');
 }
@@ -1928,7 +1966,9 @@ def _group_payload(g: Group, args: Dict[str, Any],
             "spaces": c.spaces or booth_span(c.booth),
             "parts": h["parts"],
             "reason": h["reason"],
+            "reason_key": h.get("reason_key", ""),
             "confidence": h["confidence"],
+            "conf_key": h.get("conf_key", ""),
             "split": c.booth in splits,
         })
     if joints:
